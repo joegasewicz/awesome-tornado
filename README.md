@@ -66,6 +66,7 @@ SQLAlchemy helpers doing login/logout/register in Tornado (Currently no document
 
 ### Utils
 - [tornadomail](https://github.com/equeny/tornadomail) - Django mail system ported to tornado and made asynchronous
+- [tornado-plandalf](https://github.com/plandalf/tornado-plandalf) - Template helpers for Buy buttons, checkouts in the page and deadline timers.
 
 ## Resources
 
